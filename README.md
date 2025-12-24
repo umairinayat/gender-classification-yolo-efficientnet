@@ -58,8 +58,8 @@ pip install scikit-learn tqdm
 
 1. Clone this repository:
 ```bash
-git clone <your-repository-url>
-cd F2022266617
+git clone https://github.com/umairinayat/gender-classification-yolo-efficientnet.git
+cd gender-classification-yolo-efficientnet
 ```
 
 2. Install required packages:
@@ -160,7 +160,7 @@ Detailed results and performance metrics can be found in [report.pdf](report.pdf
 This project is available for educational purposes.
 
 ## Author
-Student ID: F2022266617
+Student ID: Umair Inayat
 
 ## Contact
 For questions or collaboration, please open an issue in this repository.
